@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "project": "Kham Udom Portfolio",
+  "baseUrl": "http://localhost:4321",
+  "routes": [
+    "/",
+    "/work/charm",
+    "/work/coreai",
+    "/work/fast",
+    "/work/luminora",
+    "/work/luminora/active-mirror",
+    "/work/luminora/forma",
+    "/work/microsoft-edge",
+    "/work/the-recipe-room",
+    "/work/xbox-dashboard"
+  ],
+  "themes": [
+    {
+      "name": "portfolio-light",
+      "colorScheme": "light",
+      "application": {
+        "verify": { "selector": "html", "name": "data-theme", "value": "light" }
+      }
+    },
+    {
+      "name": "portfolio-dark",
+      "colorScheme": "dark",
+      "application": {
+        "localStorage": {
+          "key": "kham.tokens",
+          "value": "{\"theme\":\"dark\"}"
+        },
+        "verify": { "selector": "html", "name": "data-theme", "value": "dark" }
+      }
+    },
+    {
+      "name": "portfolio-contrast",
+      "colorScheme": "light",
+      "application": {
+        "localStorage": {
+          "key": "kham.tokens",
+          "value": "{\"theme\":\"contrast\"}"
+        },
+        "verify": {
+          "selector": "html",
+          "name": "data-theme",
+          "value": "contrast"
+        }
+      }
+    }
+  ],
+  "performance": { "runs": 3 },
+  "mode": "report-only"
+}

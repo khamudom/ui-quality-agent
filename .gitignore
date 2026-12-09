@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.ui-quality/
+coverage/
+*.tgz
+.env*

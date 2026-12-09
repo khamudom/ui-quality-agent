@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "project": "My frontend",
+  "baseUrl": "http://localhost:4321",
+  "routes": ["/"],
+  "mode": "report-only"
+}
